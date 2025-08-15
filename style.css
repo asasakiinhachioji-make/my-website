@@ -1,0 +1,71 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f8ff;
+    transition: background-color 0.5s ease;
+}
+
+.weather-container {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+#weather-icon {
+    font-size: 4em;
+    margin-bottom: 10px;
+}
+
+body.rainy {
+    background-color: #6c757d;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+body.rainy .weather-container {
+    background-color: #495057;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.raindrop {
+    position: absolute;
+    bottom: 100%;
+    width: 2px;
+    height: 20px;
+    background-color: #87cefa;
+    animation: fall linear infinite;
+    z-index: 0;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+    }
+}
+
+#hourly-forecast {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.forecast-item {
+    text-align: center;
+}
+
+#weather-details {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    font-size: 0.8em;
+    color: #666;
+}
